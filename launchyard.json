@@ -1,0 +1,93 @@
+{
+  "launchyard_version": "0.1.0",
+  "pack": "default",
+  "pack_version": "0.1.0",
+  "spec": {
+    "title": "Scarlet Vault",
+    "slug": "scarlet-vault",
+    "genre": "platformer",
+    "seed": 268298973,
+    "os_target": "all",
+    "edition": "rust-web",
+    "language": "rust",
+    "components": {
+      "hazard": {
+        "slot": "hazard",
+        "id": "falling_blocks",
+        "name": "Falling Blocks",
+        "desc": "Blocks that drop from the ceiling"
+      },
+      "movement": {
+        "slot": "movement",
+        "id": "floaty_jump",
+        "name": "Floaty Jump",
+        "desc": "Slow, long jumps with lots of air time"
+      },
+      "rules": {
+        "slot": "rules",
+        "id": "time_attack",
+        "name": "Time Attack",
+        "desc": "Race the clock to the flag",
+        "extra": {
+          "controls": "Left and Right to run, Up or W to jump. Hold a direction while jumping to leap forward.",
+          "intro": "Reach the flag before the timer runs out. Spare time is extra points."
+        }
+      },
+      "style": {
+        "slot": "style",
+        "id": "blueprint",
+        "name": "Blueprint",
+        "desc": "Thin technical line drawing",
+        "extra": {
+          "font": "\"Avenir Next\", Futura, \"Segoe UI\", sans-serif",
+          "frame": "dashed",
+          "radius": "4px"
+        }
+      },
+      "theme": {
+        "slot": "theme",
+        "id": "crimson_grid",
+        "name": "Crimson Grid",
+        "desc": "Crimson on dark wine, sharp saw-wave sound",
+        "extra": {
+          "accent": "#FF3366",
+          "bg": "#1A050B",
+          "danger": "#FFD166",
+          "root": "98.0",
+          "scale": "0, 2, 3, 5, 7, 8, 10",
+          "tempo": "136",
+          "text": "#FFD9E2",
+          "wave": "Saw"
+        }
+      }
+    },
+    "params": {
+      "hazards": 3,
+      "height": 15,
+      "hue_shift": -18,
+      "targets": 5,
+      "tick_ms": 86,
+      "tone_shift": 0,
+      "turn_limit": 951,
+      "width": 29
+    },
+    "description": "Scarlet Vault is a platformer with Floaty Jump movement, Falling Blocks as hazards and Time Attack rules. It gets harder as you play, keeps your best score and has sound synthesized in code. Rust, browser window; covered by tests, no extra dependencies."
+  },
+  "fingerprint": "e5a49e87925a3e4aafd65b3bb97455c7e882d15f8bb4f854ace0a79f4d4e9e45",
+  "files": [
+    "Cargo.toml",
+    "src/lib.rs",
+    "src/base.rs",
+    "src/main.rs",
+    "src/rng.rs",
+    "tests/cli.rs",
+    "README.md",
+    "src/gui.rs",
+    "src/app.rs",
+    "src/audio.rs",
+    "assets/index.html",
+    "tests/gui.rs",
+    ".github/workflows/ci.yml"
+  ],
+  "throwaway": false
+}

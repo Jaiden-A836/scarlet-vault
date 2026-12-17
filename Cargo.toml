@@ -1,0 +1,28 @@
+[package]
+name = "scarlet-vault"
+version = "0.1.0"
+edition = "2021"
+description = "Scarlet Vault is a platformer with Floaty Jump movement, Falling Blocks as hazards and Time Attack rules. It gets harder as you play, keeps your best score and has sound synthesized in code. Rust, browser window; covered by tests, no extra dependencies."
+license = "MIT"
+readme = "README.md"
+
+[lib]
+name = "scarlet_vault"
+path = "src/lib.rs"
+
+[[bin]]
+name = "scarlet-vault"
+path = "src/main.rs"
+
+[lints.rust]
+unsafe_code = "forbid"
+
+[profile.dev]
+opt-level = 2
+
+[profile.release]
+opt-level = 3
+lto = "thin"
+codegen-units = 1
+strip = true
+panic = "abort"
